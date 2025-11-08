@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+    <link rel="stylesheet" href="css/form.css">
+
+</head>
+<body>
+    <div class="contenedorForm">
+        <h1>¿Quieres compartir tu receta favorita? Envianosla a traves del formulario</h1>
+        <form action="recetas.php">
+            <fieldset>
+                <label for="nombre">Nombre</label>
+                <input type="text" name="nombre" id="nombre"><br>
+
+                <label for="apellido">Apellido</label>
+                <input type="text" name="apellido" id="apellido" required><br>
+
+                <label for="ciudad">Ciudad</label>
+                <input type="text" name="ciudad" id="ciudad" required><br>
+
+                <label for="telefono">Telefono</label>
+                <input type="tel" name="telefono" id="telefono" required><br>
+            </fieldset>
+            <h1>Comparte tu receta</h1>
+            <fieldset>
+                <label for="titulo">Nombre de la receta</label>
+                <input type="text" name="titulo" id="titulo" required>
+
+                <label for="descripcion">Describe tu receta</label>
+                <input type="descripcion" name="descripcion" id="descripcion" required>
+
+                <label for="ingredientes">Ingresa los ingredientes</label>
+                <input type="text" name="ingredientes" id="ingredientes" required>
+
+                <label for="preparacion">Indica como se prepara</label>
+                <input type="text" name="preparacion" id="preparacion" required>
+            </fieldset>
+
+            <button type="submit" class="btn-submit">Compartir Receta</button>
+        </form>
+    </div>
+</body>
+</html>
